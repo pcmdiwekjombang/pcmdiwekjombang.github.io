@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pimpinan Cabang Muhammadiyah Diwek — Kabupaten Jombang</title>
+    <!-- Memuat Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Memuat Font Inter dari Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        primary: {
+                            DEFAULT: '#007a33', /* Hijau Muhammadiyah */
+                            dark: '#005c26',
+                            light: '#e6f4ec',
+                            50: '#f2faf5',
+                        },
+                        navy: {
+                            DEFAULT: '#001a72', /* Biru Dongker sesuai teks logo */
+                            dark: '#001252',
+                            light: '#e8ecf8',
+                        },
+                        slateDark: '#0f172a',
+                        slateGray: '#475569',
+                        lightBg: '#f8fafc',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-sans text-slateDark bg-white antialiased selection:bg-primary selection:text-white">
+
+    <!-- Navigasi Sticky dengan Efek Blur -->
+    <nav class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200 transition-all">
+        <div class="w-[92%] max-w-[1140px] mx-auto py-3 flex justify-between items-center">
+            <!-- Logo Resmi PCM Diwek Jombang -->
+            <a href="#" class="flex items-center gap-3 group">
+                <img 
+                    src="logo muham1.png" 
+                    alt="Logo Pimpinan Cabang Muhammadiyah Diwek Kabupaten Jombang" 
+                    class="h-11 sm:h-12 w-auto object-contain"
+                    onerror="this.style.display='none'; document.getElementById('logo-fallback').classList.remove('hidden');"
+                >
+                <!-- Fallback jika gambar belum diunggah di folder yang sama -->
+                <div id="logo-fallback" class="hidden flex items-center gap-2.5">
+                    <div class="w-10 h-10 rounded-full bg-primary text-white flex items-center justify-center font-extrabold text-sm shadow-sm">
+                        PCM
+                    </div>
+                    <div class="leading-tight">
+                        <span class="block text-sm sm:text-base font-extrabold text-navy tracking-tight">PIMPINAN CABANG MUHAMMADIYAH</span>
+                        <span class="block text-xs font-bold text-primary tracking-wide">DIWEK • KABUPATEN JOMBANG</span>
+                    </div>
+                </div>
+            </a>
+
+            <!-- Menu Navigasi Desktop -->
+            <ul class="hidden md:flex items-center gap-7">
+                <li>
+                    <a href="#tentang" class="text-[0.95rem] font-semibold text-slateGray hover:text-primary transition-colors">Visi &amp; Misi</a>
+                </li>
+                <li>
+                    <a href="#program" class="text-[0.95rem] font-semibold text-slateGray hover:text-primary transition-colors">Program</a>
+                </li>
+                <li>
+                    <a href="#tim" class="text-[0.95rem] font-semibold text-slateGray hover:text-primary transition-colors">Pimpinan</a>
+                </li>
+                <li>
+                    <a href="https://pcmdiwekjombang.blogspot.com/" target="_blank" rel="noopener noreferrer" class="text-[0.95rem] font-semibold text-navy hover:text-primary transition-colors">
+                        Blog Resmi ↗
+                    </a>
+                </li>
+                <li>
+                    <a href="#kontak" class="bg-primary hover:bg-primary-dark text-white text-[0.95rem] font-semibold px-5 py-2.5 rounded-lg transition-all shadow-sm hover:shadow">
+                        Kontak
+                    </a>
+                </li>
+            </ul>
+
+            <!-- Tombol Menu Mobile -->
+            <button id="mobile-menu-btn" aria-label="Buka Menu" class="md:hidden p-2 rounded-lg text-slateDark hover:bg-slate-100 focus:outline-none">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                </svg>
+            </button>
+        </div>
+
+        <!-- Dropdown Menu Mobile -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-slate-200 px-6 py-4 space-y-3">
+            <a href="#tentang" class="mobile-link block font-semibold text-slateGray hover:text-primary py-1">Visi &amp; Misi</a>
+            <a href="#program" class="mobile-link block font-semibold text-slateGray hover:text-primary py-1">Program &amp; Amal Usaha</a>
+            <a href="#tim" class="mobile-link block font-semibold text-slateGray hover:text-primary py-1">Struktur Pimpinan</a>
+            <a href="https://pcmdiwekjombang.blogspot.com/" target="_blank" rel="noopener noreferrer" class="mobile-link block font-semibold text-navy hover:text-primary py-1">Blog Resmi PCM Diwek ↗</a>
+            <a href="#kontak" class="mobile-link block text-center bg-primary text-white font-semibold py-2.5 rounded-lg mt-2">Hubungi Kami</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="py-20 md:py-28 text-center bg-[radial-gradient(circle_at_top,#e6f4ec_0%,#ffffff_72%)]">
+        <div class="w-[90%] max-w-[1100px] mx-auto">
+            <span class="inline-block bg-primary-light text-primary text-sm font-semibold px-4 py-1.5 rounded-full mb-5 border border-primary/15">
+                Pimpinan Cabang Muhammadiyah (PCM) Diwek • Kab. Jombang
+            </span>
+            <h1 class="text-3xl sm:text-4xl md:text-5xl font-extrabold leading-tight max-w-[820px] mx-auto mb-5 tracking-tight text-navy">
+                Gerakan Dakwah Islam Berkemajuan di Kecamatan Diwek
+            </h1>
+            <p class="text-slateGray text-base sm:text-lg md:text-[1.15rem] max-w-[660px] mx-auto mb-9 leading-relaxed">
+                Menghadirkan syiar Islam yang mencerahkan serta memajukan bidang pendidikan, sosial, dan pemberdayaan umat bagi masyarakat Kecamatan Diwek, Kabupaten Jombang.
+            </p>
+            <div class="flex flex-wrap justify-center gap-4">
+                <a href="#program" class="inline-block bg-primary hover:bg-primary-dark text-white font-semibold px-7 py-3.5 rounded-lg transition-all duration-200 hover:-translate-y-0.5 shadow-sm">
+                    Program &amp; Amal Usaha
+                </a>
+                <a href="https://pcmdiwekjombang.blogspot.com/" target="_blank" rel="noopener noreferrer" class="inline-block bg-white hover:bg-navy-light text-navy border border-navy/20 font-semibold px-7 py-3.5 rounded-lg transition-all duration-200 hover:-translate-y-0.5">
+                    Kunjungi Blog Resmi ↗
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Visi & Misi Section -->
+    <section id="tentang" class="py-20">
+        <div class="w-[90%] max-w-[1100px] mx-auto">
+            <div class="text-center mb-14">
+                <h2 class="text-3xl font-bold tracking-tight mb-2 text-navy">Visi &amp; Misi</h2>
+                <p class="text-slateGray">Landasan gerak dakwah Pimpinan Cabang Muhammadiyah Diwek Kabupaten Jombang.</p>
+            </div>
+            
+            <!-- CATATAN: Silakan sesuaikan butir Visi & Misi di bawah ini apabila terdapat redaksi khusus pada https://pcmdiwekjombang.blogspot.com/ -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- Kartu Visi -->
+                <div class="p-8 border border-slate-200 rounded-xl bg-white hover:border-primary/40 transition-colors shadow-sm">
+                    <div class="inline-flex items-center justify-center w-10 h-10 rounded-lg bg-primary-light text-primary font-bold mb-4">
+                        01
+                    </div>
+                    <h3 class="text-primary font-bold text-xl mb-3">Visi</h3>
+                    <p class="text-slateGray leading-relaxed">
+                        Menegakkan dan menjunjung tinggi Agama Islam sehingga terwujud masyarakat Islam yang sebenar-benarnya di wilayah Kecamatan Diwek, Kabupaten Jombang melalui gerakan dakwah dan tajdid yang berkemajuan.
+                    </p>
+                </div>
+                <!-- Kartu Misi -->
+                <div class="p-8 border border-slate-200 rounded-xl bg-white hover:border-primary/40 transition-colors shadow-sm">
+                    <div class="inline-flex items-center justify-center w-10 h-10 rounded-lg bg-navy-light text-navy font-bold mb-4">
+                        02
+                    </div>
+                    <h3 class="text-navy font-bold text-xl mb-3">Misi</h3>
+                    <ul class="text-slateGray space-y-2.5 leading-relaxed list-disc list-inside">
+                        <li>Mengoptimalkan dakwah Islam amar ma'ruf nahi munkar di tengah masyarakat Diwek.</li>
+                        <li>Mengembangkan kualitas pendidikan dan kaderisasi generasi muda Muhammadiyah.</li>
+                        <li>Memperluas pelayanan sosial, kesehatan, dan pemberdayaan ekonomi umat.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Program & Amal Usaha -->
+    <section id="program" class="py-20 bg-lightBg border-y border-slate-100">
+        <div class="w-[90%] max-w-[1100px] mx-auto">
+            <div class="text-center mb-14">
+                <h2 class="text-3xl font-bold tracking-tight mb-2 text-navy">Program &amp; Gerakan Utama</h2>
+                <p class="text-slateGray">Fokus pengabdian dan pembinaan umat di lingkungan PCM Diwek.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Program 1 -->
+                <div class="bg-white p-8 rounded-xl border border-slate-200 transition-all duration-300 hover:-translate-y-1.5 hover:shadow-xl hover:shadow-slate-200/50">
+                    <div class="text-3xl mb-4" aria-hidden="true">🕌</div>
+                    <h3 class="text-lg font-bold mb-2.5 text-navy">Tabligh &amp; Pembinaan Ranting</h3>
+                    <p class="text-slateGray text-[0.95rem] leading-relaxed">
+                        Kajian rutin warga Muhammadiyah, penguatan masjid/mushola, serta konsolidasi Pimpinan Ranting Muhammadiyah (PRM) se-Kecamatan Diwek.
+                    </p>
+                </div>
+
+                <!-- Program 2 -->
+                <div class="bg-white p-8 rounded-xl border border-slate-200 transition-all duration-300 hover:-translate-y-1.5 hover:shadow-xl hover:shadow-slate-200/50">
+                    <div class="text-3xl mb-4" aria-hidden="true">🎓</div>
+                    <h3 class="text-lg font-bold mb-2.5 text-navy">Pendidikan &amp; Kaderisasi</h3>
+                    <p class="text-slateGray text-[0.95rem] leading-relaxed">
+                        Pengelolaan Amal Usaha Pendidikan serta sinergi bersama organisasi otonom (Aisyiyah, Pemuda Muhammadiyah, Nasyiatul Aisyiyah, IPM, dan Tapak Suci).
+                    </p>
+                </div>
+
+                <!-- Program 3 -->
+                <div class="bg-white p-8 rounded-xl border border-slate-200 transition-all duration-300 hover:-translate-y-1.5 hover:shadow-xl hover:shadow-slate-200/50">
+                    <div class="text-3xl mb-4" aria-hidden="true">🤝</div>
+                    <h3 class="text-lg font-bold mb-2.5 text-navy">Sosial &amp; Layanan Umat</h3>
+                    <p class="text-slateGray text-[0.95rem] leading-relaxed">
+                        Penghimpunan dan penyaluran zakat, infak, sedekah (LAZISMU), santunan sosial, serta bakti masyarakat di wilayah Kabupaten Jombang.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Struktur Pimpinan / Pengurus Harian -->
+    <section id="tim" class="py-20">
+        <div class="w-[90%] max-w-[1100px] mx-auto">
+            <div class="text-center mb-14">
+                <h2 class="text-3xl font-bold tracking-tight mb-2 text-navy">Struktur Pimpinan Harian</h2>
+                <p class="text-slateGray">Jajaran Pimpinan Cabang Muhammadiyah Diwek Kabupaten Jombang.</p>
+            </div>
+
+            <!-- CATATAN: Ganti teks di dalam tanda kurung siku [...] dengan nama pengurus lengkap dari halaman Struktur Organisasi di https://pcmdiwekjombang.blogspot.com/ -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Ketua -->
+                <div class="text-center p-7 border border-slate-200 rounded-xl bg-white hover:border-primary/40 transition-all">
+                    <div class="w-16 h-16 bg-primary-light text-primary text-xl font-bold rounded-full flex items-center justify-center mx-auto mb-4">
+                        K
+                    </div>
+                    <span class="inline-block text-xs font-bold uppercase tracking-wider text-primary mb-1">Ketua PCM</span>
+                    <h3 class="text-base font-bold text-slateDark">[Nama Ketua PCM Diwek]</h3>
+                </div>
+
+                <!-- Wakil Ketua -->
+                <div class="text-center p-7 border border-slate-200 rounded-xl bg-white hover:border-primary/40 transition-all">
+                    <div class="w-16 h-16 bg-navy-light text-navy text-xl font-bold rounded-full flex items-center justify-center mx-auto mb-4">
+                        WK
+                    </div>
+                    <span class="inline-block text-xs font-bold uppercase tracking-wider text-navy mb-1">Wakil Ketua</span>
+                    <h3 class="text-base font-bold text-slateDark">[Nama Wakil Ketua]</h3>
+                </div>
+
+                <!-- Sekretaris -->
+                <div class="text-center p-7 border border-slate-200 rounded-xl bg-white hover:border-primary/40 transition-all">
+                    <div class="w-16 h-16 bg-primary-light text-primary text-xl font-bold rounded-full flex items-center justify-center mx-auto mb-4">
+                        S
+                    </div>
+                    <span class="inline-block text-xs font-bold uppercase tracking-wider text-primary mb-1">Sekretaris</span>
+                    <h3 class="text-base font-bold text-slateDark">[Nama Sekretaris PCM]</h3>
+                </div>
+
+                <!-- Bendahara -->
+                <div class="text-center p-7 border border-slate-200 rounded-xl bg-white hover:border-primary/40 transition-all">
+                    <div class="w-16 h-16 bg-navy-light text-navy text-xl font-bold rounded-full flex items-center justify-center mx-auto mb-4">
+                        B
+                    </div>
+                    <span class="inline-block text-xs font-bold uppercase tracking-wider text-navy mb-1">Bendahara</span>
+                    <h3 class="text-base font-bold text-slateDark">[Nama Bendahara PCM]</h3>
+                </div>
+            </div>
+
+            <div class="mt-10 text-center">
+                <a href="https://pcmdiwekjombang.blogspot.com/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-sm font-semibold text-primary hover:text-primary-dark underline underline-offset-4">
+                    Lihat susunan majelis dan informasi lengkap di pcmdiwekjombang.blogspot.com ↗
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kontak / CTA -->
+    <section id="kontak" class="bg-gradient-to-r from-navy to-primary text-white text-center py-20">
+        <div class="w-[90%] max-w-[1100px] mx-auto">
+            <h2 class="text-3xl font-bold tracking-tight mb-3">Terhubung dengan PCM Diwek Jombang</h2>
+            <p class="text-white/90 text-base sm:text-lg max-w-2xl mx-auto mb-8">
+                Sekretariat Pimpinan Cabang Muhammadiyah Diwek, Kabupaten Jombang, Jawa Timur. Ikuti berita kegiatan dan kajian terbaru melalui portal resmi kami.
+            </p>
+            <div class="flex flex-wrap justify-center gap-4">
+                <a href="https://pcmdiwekjombang.blogspot.com/" target="_blank" rel="noopener noreferrer" class="inline-block bg-white hover:bg-slate-50 text-navy font-semibold px-7 py-3.5 rounded-lg transition-all duration-200 hover:-translate-y-0.5 shadow-md">
+                    Buka Blog Resmi PCM Diwek ↗
+                </a>
+                <button id="open-modal-btn" class="inline-block bg-primary-dark/60 hover:bg-primary-dark text-white border border-white/30 font-semibold px-7 py-3.5 rounded-lg transition-all duration-200 hover:-translate-y-0.5 cursor-pointer">
+                    Kirim Pesan / Silaturahmi
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-10 border-t border-slate-200 text-slateGray text-sm bg-white">
+        <div class="w-[90%] max-w-[1100px] mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
+            <div class="flex items-center gap-3">
+                <img 
+                    src="logo muham1.png" 
+                    alt="Logo PCM Diwek Jombang" 
+                    class="h-9 w-auto object-contain"
+                    onerror="this.style.display='none'"
+                >
+                <span class="font-semibold text-slateDark">Pimpinan Cabang Muhammadiyah Diwek</span>
+            </div>
+            <p class="text-center sm:text-right">&copy; 2026 PCM Diwek Kabupaten Jombang. Di-host menggunakan GitHub Pages.</p>
+        </div>
+    </footer>
+
+    <!-- Modal Kontak Interaktif -->
+    <div id="contact-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-900/50 backdrop-blur-sm p-4">
+        <div class="bg-white rounded-2xl max-w-md w-full p-6 sm:p-8 shadow-2xl border border-slate-100 transform transition-all">
+            <div class="flex justify-between items-center mb-4">
+                <h3 class="text-xl font-bold text-navy">Sekretariat PCM Diwek</h3>
+                <button id="close-modal-btn" class="text-slate-400 hover:text-slateDark p-1 rounded-lg">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+                    </svg>
+                </button>
+            </div>
+            <p class="text-slateGray text-sm mb-5">
+                Silakan kirim pesan silaturahmi, informasi kegiatan ranting, atau kunjungi portal resmi kami.
+            </p>
+            
+            <!-- Kotak Salin Tautan Blog -->
+            <div class="flex items-center justify-between bg-lightBg border border-slate-200 rounded-lg p-3 mb-5">
+                <span id="email-text" class="text-xs sm:text-sm font-semibold text-navy truncate pr-2">https://pcmdiwekjombang.blogspot.com/</span>
+                <button id="copy-email-btn" class="shrink-0 text-xs font-semibold bg-primary-light text-primary hover:bg-primary hover:text-white px-3 py-1.5 rounded-md transition-colors">
+                    Salin Tautan
+                </button>
+            </div>
+
+            <form id="quick-contact-form" class="space-y-4">
+                <div>
+                    <label class="block text-xs font-semibold text-slateDark uppercase tracking-wider mb-1">Nama / Asal Ranting</label>
+                    <input type="text" required placeholder="Contoh: Ahmad — PRM Cukir" class="w-full px-3.5 py-2.5 rounded-lg border border-slate-200 text-sm focus:outline-none focus:border-primary">
+                </div>
+                <div>
+                    <label class="block text-xs font-semibold text-slateDark uppercase tracking-wider mb-1">Pesan</label>
+                    <textarea rows="3" required placeholder="Tuliskan pesan atau keperluan Anda..." class="w-full px-3.5 py-2.5 rounded-lg border border-slate-200 text-sm focus:outline-none focus:border-primary"></textarea>
+                </div>
+                <button type="submit" class="w-full bg-primary hover:bg-primary-dark text-white font-semibold py-2.5 rounded-lg transition-colors">
+                    Kirim Pesan
+                </button>
+            </form>
+            <div id="form-feedback" class="hidden mt-4 p-3 rounded-lg bg-emerald-50 text-emerald-700 text-sm font-medium text-center border border-emerald-200">
+                Pesan berhasil tercatat! Terima kasih telah menghubungi PCM Diwek.
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Navigasi Mobile Toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const mobileLinks = document.querySelectorAll('.mobile-link');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // Interaksi Modal Kontak
+        const modal = document.getElementById('contact-modal');
+        const openModalBtn = document.getElementById('open-modal-btn');
+        const closeModalBtn = document.getElementById('close-modal-btn');
+        const copyEmailBtn = document.getElementById('copy-email-btn');
+        const emailText = document.getElementById('email-text').innerText;
+        const contactForm = document.getElementById('quick-contact-form');
+        const formFeedback = document.getElementById('form-feedback');
+
+        openModalBtn.addEventListener('click', () => {
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        });
+
+        const closeModal = () => {
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+            formFeedback.classList.add('hidden');
+            contactForm.reset();
+        };
+
+        closeModalBtn.addEventListener('click', closeModal);
+        modal.addEventListener('click', (e) => {
+            if (e.target === modal) closeModal();
+        });
+
+        // Salin Tautan menggunakan execCommand
+        copyEmailBtn.addEventListener('click', () => {
+            const tempInput = document.createElement('input');
+            tempInput.value = emailText;
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            document.execCommand('copy');
+            document.body.removeChild(tempInput);
+
+            copyEmailBtn.innerText = 'Tersalin!';
+            setTimeout(() => {
+                copyEmailBtn.innerText = 'Salin Tautan';
+            }, 2000);
+        });
+
+        // Simulasi Pengiriman Form
+        contactForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            formFeedback.classList.remove('hidden');
+            setTimeout(() => {
+                closeModal();
+            }, 2000);
+        });
+    </script>
+</body>
+</html>
